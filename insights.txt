@@ -1,0 +1,33 @@
+Task 3: Outlier Handling
+I selected the Reviews column for outlier analysis because it clearly shows the difference between normal apps and very popular ones. 
+Using the IQR method, apps with extremely high review counts appeared as outliers, but these values are valid and represent successful apps.
+Removing such values would hide important business information. 
+To control their effect without losing them, I capped the extreme values instead of deleting them. 
+I did not change outliers in other columns. Ratings are already limited between 1 and 5, and high values in Price or Installs usually represent premium or popular apps. 
+This approach keeps the data realistic while avoiding unnecessary data loss.
+
+
+Task 5: EDA Insights
+
+Plot 1 shows the number of apps in each category to identify competition.
+Categories like Family and Game have the highest number of apps, indicating strong competition.
+Plot 2 compares free and paid apps. The result shows that free apps dominate the Play Store, 
+suggesting that most developers prefer free or freemium models.
+Plot 3 explores the relationship between ratings and reviews. 
+The plot shows no strong relationship, meaning popular apps do not always have higher ratings.
+Plot 4 provides an unexpected insight. 
+Paid apps have slightly higher average ratings than free apps, possibly because paying users give more thoughtful feedback.
+
+Task 6: Anti-Cheat Thinking Task -
+Q1: If Google removes apps with missing ratings, what bias will be introduced?
+Removing apps with missing ratings would introduce popularity bias. 
+Most apps without ratings are new or less visible, not low quality. 
+By removing them, the dataset would mainly include older and well-known apps. 
+This would make the Play Store appear better than it actually is and reduce the representation of new developers. 
+Any analysis based on this data would give a misleading view of app quality and success.
+
+Q2: Why is “more data” not always better than “clean data”?
+More data is not always better because messy data can lead to wrong results. 
+If data contains missing values, wrong formats, or unclear outliers, analysis becomes unreliable. 
+Clean data ensures calculations and insights are correct. 
+In many cases, a smaller but well-cleaned dataset gives better and more useful insights than a large dataset full of errors.
